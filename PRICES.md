@@ -1,7 +1,7 @@
 # Daily LLM API Price & Arbitrage Tracker
 
 > Auto-synced daily at **08:30 HKT** from [LLMFare.com](https://llmfare.com/en/) open static feed (`/api/prices.json`).
-> Last updated: **2026-12-30** (USD/CNY: `6.6916` · Tracked: **87** flagship / **480** total models)
+> Last updated: **2026-12-31** (USD/CNY: `6.6822` · Tracked: **87** flagship / **480** total models)
 
 ## Largest Multi-Channel Price Spreads
 
@@ -25,7 +25,7 @@
 | Gemini 4 Carbon | Google | $4 / $20 | $2.2 / $11 (AIHubMix Gateway) | 1.82x | 97 |
 | Claude Opus 5.6 | Anthropic | $4 / $20 | $4 / $20 (Anthropic Official) | 1x | 98 |
 | Kimi K3.2 Flash | Moonshot AI (Kimi) | $0.2991 / $1.1966 | $0.2989 / $1.1955 (Volcengine Ark (CN)) | 1x | 92 |
-| Kimi K3.1 Pro | Moonshot AI (Kimi) | $1.9437 / $10.1671 | $1.9 / $9.5 (DeepInfra) | 1.42x | 93 |
+| Kimi K3.1 Pro | Moonshot AI (Kimi) | $1.9437 / $10.1671 | $0.3 / $8 (OpenRouter) | 2.45x | 93 |
 | Claude Fable 5.2 | Anthropic | $8 / $40 | $8 / $40 (Anthropic Official) | 1x | 98 |
 | Muse Ember 1.1 | Meta | $0.07 / $0.35 | $0.07 / $0.35 (Meta Official API) | 1x | 92 |
 | Muse Wonder | Meta | $4 / $20 | $4 / $20 (Meta Official API) | 1x | 93 |
@@ -43,7 +43,7 @@
 | GPT-6.1 Sol | OpenAI | $2 / $10 | $2 / $10 (OpenAI Official) | 1x | 93 |
 | GPT-6 Sol | OpenAI | $2 / $10 | $2 / $10 (OpenAI Official) | 1x | 93 |
 | DeepSeek V4.1 Flash 1214 | DeepSeek | $0.15 / $0.6 | $0.098 / $0.294 (DeepInfra) | 3.5x | 91 |
-| Kimi K3 | Moonshot AI (Kimi) | $2.9879 / $14.9395 | $2.3062 / $11.5312 (Eden AI) | 1.95x | 92 |
+| Kimi K3 | Moonshot AI (Kimi) | $2.9879 / $14.9395 | $2.303 / $11.515 (Eden AI) | 1.95x | 92 |
 | Step 5 Preview | StepFun | $1.04613 / $2.98895 | $1 / $2.7 (Tencent Cloud TokenHub) | 1x | 91 |
 | Grok 4.7 | xAI | $2 / $6 | $2 / $6 (xAI Official Console) | 1x | 92 |
 | Qwen3.8 Max | Alibaba Qwen | $1.77744 / $5.33231 | $1.65 / $4.951 (Eden AI) | 1.3x | 92 |
