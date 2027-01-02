@@ -1,16 +1,16 @@
 # Daily LLM API Price & Arbitrage Tracker
 
 > Auto-synced daily at **08:30 HKT** from [LLMFare.com](https://llmfare.com/en/) open static feed (`/api/prices.json`).
-> Last updated: **2027-01-01** (USD/CNY: `6.6754` · Tracked: **87** flagship / **480** total models)
+> Last updated: **2027-01-02** (USD/CNY: `6.6763` · Tracked: **87** flagship / **480** total models)
 
 ## Largest Multi-Channel Price Spreads
 
 | Model | Vendor | Cheapest Gateway (In / Out per 1M) | Highest Channel (In / Out per 1M) | Spread |
 | :--- | :--- | :--- | :--- | :--- |
+| Hy4.1 flash | Tencent Hunyuan | $0.056 / $0.2248 (DeepInfra) | $0.6 / $2.4 (OpenRouter) | **10.7x (Save 91%)** |
 | GLM-5.3 | Zhipu AI (GLM) | $0.2 / $0.64 (Eden AI) | $2.1 / $6.6 (Fireworks AI) | **10.42x (Save 90%)** |
 | GLM-5.3-Flash | Zhipu AI (GLM) | $0.025 / $0.07 (Eden AI) | $0.225 / $0.75 (Fireworks AI) | **9.71x (Save 90%)** |
-| Hy4.1 flash | Tencent Hunyuan | $0.07 / $0.281 (Tencent Cloud TokenHub) | $0.6 / $2.4 (OpenRouter) | **8.56x (Save 88%)** |
-| DeepSeek V4.1 Flash | DeepSeek | $0.05 / $0.24 (OpenRouter) | $0.45 / $1.8 (Fireworks AI) | **8.18x (Save 88%)** |
+| DeepSeek V4.1 Flash | DeepSeek | $0.0675 / $0.27 (AI/ML API) | $0.45 / $1.8 (Fireworks AI) | **6.67x (Save 85%)** |
 | Qwen3.8 27B | Alibaba Qwen | $0.09 / $0.44 (Eden AI) | $0.4761 / $3.3856 (AI/ML API) | **6.61x (Save 85%)** |
 | DeepSeek V4 Flash | DeepSeek | $0.09 / $0.18 (Eden AI) | $0.4483 / $1.345 (SiliconFlow (CN)) | **5.81x (Save 83%)** |
 
@@ -24,7 +24,7 @@
 | Gemini 4 Carbon | Google | $4 / $20 | $2.2 / $11 (AIHubMix Gateway) | 1.82x | 97 |
 | Claude Opus 5.6 | Anthropic | $4 / $20 | $4 / $20 (Anthropic Official) | 1x | 98 |
 | Claude Sonnet 5.6 | Anthropic | $2 / $10 | $2 / $10 (Anthropic Official) | 1x | 97 |
-| Kimi K3.2 Flash | Moonshot AI (Kimi) | $0.2991 / $1.1966 | $0.2989 / $1.1955 (Volcengine Ark (CN)) | 1.25x | 92 |
+| Kimi K3.2 Flash | Moonshot AI (Kimi) | $0.2991 / $1.1966 | $0.2989 / $1.1955 (Volcengine Ark (CN)) | 1.32x | 92 |
 | Kimi K3.1 Pro | Moonshot AI (Kimi) | $1.9437 / $10.1671 | $1.9 / $9.5 (DeepInfra) | 1.42x | 93 |
 | Claude Fable 5.2 | Anthropic | $8 / $40 | $8 / $40 (Anthropic Official) | 1x | 98 |
 | Muse Ember 1.1 | Meta | $0.07 / $0.35 | $0.07 / $0.35 (Meta Official API) | 1x | 92 |
@@ -33,11 +33,11 @@
 | Gemini Helium | Google | $1.5 / $7.5 | $1.5 / $7.5 (Google AI Studio) | 1x | 92 |
 | GLM-5.3 | Zhipu AI (GLM) | $1.19516 / $4.18306 | $0.2 / $0.64 (Eden AI) | 10.42x | 92 |
 | Mistral 5 Nano | Mistral AI | $0.105 / $0.3 | $0.042 / $0.12 (Eden AI) | 2.5x | 90 |
-| GLM-5.4 | Zhipu AI (GLM) | $1.19516 / $4.18306 | $1.19 / $3.74 (Eden AI) | 1.29x | 92 |
+| GLM-5.4 | Zhipu AI (GLM) | $1.19516 / $4.18306 | $1.19 / $3.74 (Eden AI) | 1.18x | 92 |
 | Muse Spark 1.3 | Meta | $1.25 / $4.25 | $1.25 / $4.25 (Meta Official API) | 1x | 92 |
 | Qwen4 Max | Alibaba Qwen | $1.497163 / $4.491489 | $1.413 / $4.24 (Novita AI) | 1x | 92 |
 | Step 5 | StepFun | $1.05043 / $3.00124 | $1 / $2.7 (Tencent Cloud TokenHub) | 1.16x | 91 |
-| DeepSeek V4.1 Flash | DeepSeek | $0.29754 / $1.19015 | $0.05 / $0.24 (OpenRouter) | 8.18x | 92 |
+| DeepSeek V4.1 Flash | DeepSeek | $0.29754 / $1.19015 | $0.0675 / $0.27 (AI/ML API) | 6.67x | 92 |
 | GPT-6.2 Sol | OpenAI | $2 / $10 | $2 / $10 (OpenAI Official) | 1x | 95 |
 | GPT-6.1 Sol | OpenAI | $2 / $10 | $2 / $10 (OpenAI Official) | 1x | 93 |
 | GPT-6 Sol | OpenAI | $2 / $10 | $2 / $10 (OpenAI Official) | 1x | 93 |
@@ -46,12 +46,12 @@
 | Step 5 Preview | StepFun | $1.04613 / $2.98895 | $1 / $2.7 (Tencent Cloud TokenHub) | 1x | 91 |
 | Grok 4.7 | xAI | $2 / $6 | $2 / $6 (xAI Official Console) | 1x | 92 |
 | Qwen3.8 Max | Alibaba Qwen | $1.77744 / $5.33231 | $1.65 / $4.951 (Eden AI) | 1.3x | 92 |
-| GPT-5.6 Sol | OpenAI | $5 / $30 | $4 / $20 (AIHubMix Gateway) | 1.39x | 93 |
+| GPT-5.6 Sol | OpenAI | $5 / $30 | $4 / $20 (AIHubMix Gateway) | 1.53x | 93 |
 | Claude Sonnet 5.5 | Anthropic | $2 / $10 | $2 / $10 (Anthropic Official) | 1x | 93 |
 | GLM-5.3-Flash | Zhipu AI (GLM) | $0.11952 / $0.41831 | $0.025 / $0.07 (Eden AI) | 9.71x | 88 |
 | Gemini 3.8 Flash | Google | $1.5 / $7.5 | $0.75 / $3.75 (AIHubMix Gateway) | 2x | 92 |
-| MiniMax-M4 | MiniMax | $0.7491 / $2.9963 | $0.7484 / $2.9937 (Alibaba Cloud Bailian (CN)) | 1.16x | 92 |
 | Gemini 3.7 Flash | Google | $1.5 / $7.5 | $0.75 / $3.75 (AIHubMix Gateway) | 2x | 91 |
+| MiniMax-M4 | MiniMax | $0.7491 / $2.9963 | $0.7484 / $2.9937 (Alibaba Cloud Bailian (CN)) | 1.16x | 92 |
 | GLM-5.3-FlashX | Zhipu AI (GLM) | $0.29879 / $1.04577 | $0.2988 / $1.0458 (Zhipu BigModel (CN)) | 1.23x | 88 |
 
 ---
